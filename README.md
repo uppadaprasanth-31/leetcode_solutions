@@ -11,6 +11,7 @@
 | [0258-add-digits](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0412-fizz-buzz) |
+| [2769-find-the-maximum-achievable-number](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/2769-find-the-maximum-achievable-number) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
 |  |
