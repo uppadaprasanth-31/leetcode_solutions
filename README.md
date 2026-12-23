@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/uppadaprasanth-31/leetcode_solutions/tree/master/0070-climbing-stairs) |
